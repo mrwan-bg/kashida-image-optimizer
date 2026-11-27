@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Kashida Image Optimizer 5.1.35\n"
+"Project-Id-Version: Kashida Image Optimizer 5.1.36\n"
 "Report-Msgid-Bugs-To: https://kashida.ly/\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -378,3 +378,24 @@ msgid "حذف النسخ المحسّنة واستعادة الصور الأصل
 msgid "If a batch is interrupted by a connection error or a server response such as HTTP 403, the progress checkpoint is saved in this browser. The batch button changes to Continue when a saved checkpoint is available. Click it to resume from the last unfinished image; successfully processed images are skipped according to the saved position. Use the same browser and website. Clearing browser storage or switching browsers may remove access to this checkpoint."
 
 msgid "A security plugin, hosting firewall, CDN/WAF, ModSecurity rule, rate limit, or a stale login/security token can block requests to WordPress admin-ajax.php. If HTTP 403 continues, check the security plugin and hosting firewall logs. Do not disable security protection globally; ask the host or plugin vendor to identify the specific rule and allow only the legitimate request if appropriate. Kashida Image Optimizer cannot override a block imposed before WordPress processes the request."
+
+msgid "Delete Optimized Files & Restore Originals"
+msgstr ""
+
+msgid "If the batch process stops, progress is saved in this browser. Click Continue to resume from the last unfinished image. Use the same browser and website, and do not clear browser data before the process finishes."
+msgstr ""
+
+msgid "Kashida Image Optimizer creates optimized WebP and AVIF versions of JPG/JPEG and PNG images while keeping the original image unchanged."
+msgstr ""
+
+msgid "Use Start Batch Conversion to optimize images already in the Media Library."
+msgstr ""
+
+msgid "Use the Kashida Optimization column in the Media Library to optimize an individual image, re-optimize it, or delete its optimized copies."
+msgstr ""
+
+msgid "Developed"
+msgstr ""
+
+msgid "Kashida Optimization"
+msgstr ""

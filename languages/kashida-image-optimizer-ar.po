@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Kashida Image Optimizer 5.1.35\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
+"Project-Id-Version: Kashida Image Optimizer 5.1.36\n"
+"POT-Creation-Date: 2026-11-27 00:00+0000\n"
+"PO-Revision-Date: 2026-11-27 00:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "Language: ar\n"
@@ -569,3 +569,24 @@ msgstr "إذا انقطعت العملية الجماعية بسبب مشكلة 
 
 msgid "A security plugin, hosting firewall, CDN/WAF, ModSecurity rule, rate limit, or a stale login/security token can block requests to WordPress admin-ajax.php. If HTTP 403 continues, check the security plugin and hosting firewall logs. Do not disable security protection globally; ask the host or plugin vendor to identify the specific rule and allow only the legitimate request if appropriate. Kashida Image Optimizer cannot override a block imposed before WordPress processes the request."
 msgstr "قد تمنع إضافة أمان أو جدار حماية الاستضافة أو CDN/WAF أو قاعدة ModSecurity أو حدود الطلبات أو انتهاء صلاحية رمز الدخول/الأمان الطلبات المرسلة إلى WordPress admin-ajax.php. إذا استمر خطأ HTTP 403، فتحقق من سجلات إضافة الأمان وجدار حماية الاستضافة. لا تعطّل الحماية بالكامل؛ اطلب من شركة الاستضافة أو مطوّر الإضافة تحديد القاعدة المسؤولة والسماح بالطلب المشروع فقط عند الحاجة. لا تستطيع إضافة كشيدة لتحسين الصور تجاوز الحظر الذي يحدث قبل أن يعالج WordPress الطلب."
+
+msgid "Delete Optimized Files & Restore Originals"
+msgstr "حذف النسخ المحسّنة واستعادة الصور الأصلية"
+
+msgid "If the batch process stops, progress is saved in this browser. Click Continue to resume from the last unfinished image. Use the same browser and website, and do not clear browser data before the process finishes."
+msgstr "إذا توقفت العملية الجماعية، يُحفظ التقدم في هذا المتصفح. اضغط «متابعة» للاستكمال من آخر صورة غير مكتملة. استخدم المتصفح والموقع نفسيهما ولا تمسح بيانات المتصفح قبل انتهاء العملية."
+
+msgid "Kashida Image Optimizer creates optimized WebP and AVIF versions of JPG/JPEG and PNG images while keeping the original image unchanged."
+msgstr "تنشئ إضافة كشيدة نسخ WebP وAVIF محسّنة من صور JPG/JPEG وPNG مع الحفاظ على الصورة الأصلية دون تعديل."
+
+msgid "Use Start Batch Conversion to optimize images already in the Media Library."
+msgstr "استخدم زر «بدء التحويل الجماعي» لتحسين الصور الموجودة مسبقًا في مكتبة الوسائط."
+
+msgid "Use the Kashida Optimization column in the Media Library to optimize an individual image, re-optimize it, or delete its optimized copies."
+msgstr "استخدم عمود «تحسين كشيدة» في مكتبة الوسائط لتحسين صورة محددة أو إعادة تحسينها أو حذف نسخها المحسّنة."
+
+msgid "Developed"
+msgstr "تطوير"
+
+msgid "Kashida Optimization"
+msgstr "تحسين كشيدة"

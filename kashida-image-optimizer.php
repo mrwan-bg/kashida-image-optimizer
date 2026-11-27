@@ -249,7 +249,7 @@ function kashimop_render_page() {
     if ( ! current_user_can( 'manage_options' ) ) return;
 
     $kashimop_translation_map = array(
-        'Kashida Image Optimizer' => __( 'كشيدة لتحسين الصور', 'kashida-image-optimizer' ),
+        'Kashida Image Optimizer' => __( 'Kashida Image Optimizer', 'kashida-image-optimizer' ),
         'Lightweight image optimization with WebP & AVIF.' => __( 'Lightweight image optimization with WebP & AVIF.', 'kashida-image-optimizer' ),
         'Settings' => __( 'Settings', 'kashida-image-optimizer' ),
         'Help' => __( 'Help', 'kashida-image-optimizer' ),
@@ -366,10 +366,10 @@ function kashimop_render_page() {
         <div class="kashimop-admin-header">
             <div class="kashimop-brand">
                 <a href="https://kashida.ly/" target="_blank" rel="noopener noreferrer">
-                    <img src="<?php echo esc_url( plugin_dir_url( __FILE__ ) . 'assets/kashida-logo.svg' ); ?>" alt="كشيدة للخدمات الإعلامية" />
+                    <img src="<?php echo esc_url( plugin_dir_url( __FILE__ ) . 'assets/kashida-logo.svg' ); ?>" alt="Kashida Media Services" />
                 </a>
                 <div>
-                    <h1><?php echo esc_html__( 'كشيدة لتحسين الصور', 'kashida-image-optimizer' ); ?></h1>
+                    <h1><?php echo esc_html__( 'Kashida Image Optimizer', 'kashida-image-optimizer' ); ?></h1>
                     <p><?php echo esc_html__( 'Lightweight image optimization with WebP & AVIF.', 'kashida-image-optimizer' ); ?></p>
                 </div>
             </div>
@@ -509,14 +509,14 @@ function kashimop_render_page() {
         <p><?php /* translators: 1: Total image attachments in the Media Library. 2: Number of attachments processed per request. */ printf( esc_html__( '%1$s image attachment(s) found in the library. Processing %2$s attachment per request for reliability.', 'kashida-image-optimizer' ), esc_html( $total ), esc_html( KASHIMOP_BATCH_SIZE ) ); ?></p>
         <button id="kashimop-start-batch" class="button button-primary"><?php echo esc_html__( 'Start Batch Conversion', 'kashida-image-optimizer' ); ?></button>
         <button id="kashimop-start-regenerate" class="button button-secondary"><?php echo esc_html__( 'Regenerate Optimized Images', 'kashida-image-optimizer' ); ?></button>
-        <button id="kashimop-restore-originals" class="button" style="margin-left:6px;"><?php echo esc_html__( 'حذف النسخ المحسّنة واستعادة الصور الأصلية', 'kashida-image-optimizer' ); ?></button>
+        <button id="kashimop-restore-originals" class="button" style="margin-left:6px;"><?php echo esc_html__( 'Delete Optimized Files & Restore Originals', 'kashida-image-optimizer' ); ?></button>
         <p class="description"><?php echo esc_html__( 'Regeneration deletes existing .webp/.avif files and recreates them using current quality settings. Restore deletes only .webp/.avif files; original JPG/PNG files are never touched.', 'kashida-image-optimizer' ); ?></p>
         <div class="kashimop-batch-notice" role="note"><strong><?php echo esc_html__( 'Note about batch processing', 'kashida-image-optimizer' ); ?></strong><p><?php echo esc_html__( 'Some hosting servers, firewalls, security plugins, or request limits may interrupt a batch when many images are processed, especially during the first run. This is not necessarily a problem with the images. If processing stops, wait briefly and click Continue to resume from the saved checkpoint. Keep the same browser and website open, and avoid clearing browser storage until the batch is complete.', 'kashida-image-optimizer' ); ?></p><p><?php echo esc_html__( 'For very large libraries, run the batch in several sessions. If HTTP 403 continues, ask your hosting provider to check its firewall/WAF logs. Do not disable security protection globally.', 'kashida-image-optimizer' ); ?></p></div>
         <div id="kashimop-progress-wrap" style="display:none;max-width:500px;margin-top:15px;background:#eee;border-radius:4px;overflow:hidden;">
             <div id="kashimop-progress-bar" style="height:24px;width:0%;background:#2271b1;color:#fff;text-align:center;line-height:24px;font-size:12px;transition:width .3s;">0%</div>
         </div>
         <p id="kashimop-progress-text"></p>
-        <p class="description" id="kashimop-resume-note"><?php echo esc_html__( 'إذا توقفت العملية الجماعية، يُحفظ التقدم في هذا المتصفح. اضغط «متابعة» للاستكمال من آخر صورة غير مكتملة. استخدم المتصفح والموقع نفسيهما ولا تمسح بيانات المتصفح قبل انتهاء العملية.', 'kashida-image-optimizer' ); ?></p>
+        <p class="description" id="kashimop-resume-note"><?php echo esc_html__( 'If the batch process stops, progress is saved in this browser. Click Continue to resume from the last unfinished image. Use the same browser and website, and do not clear browser data before the process finishes.', 'kashida-image-optimizer' ); ?></p>
         <ul id="kashimop-error-list" style="color:#b32d2e;"></ul>
 
         </section>
@@ -550,17 +550,17 @@ function kashimop_render_page() {
 
         <div id="kashimop-tab-help" class="kashimop-tab-panel">
         <section class="kashimop-card kashimop-help-card">
-            <div class="kashimop-card-heading"><div><h2><?php echo esc_html__( 'Help & Documentation', 'kashida-image-optimizer' ); ?></h2><p><?php echo esc_html__( 'كل ما تحتاج إليه لاستخدام إضافة كشيدة لتحسين الصور.', 'kashida-image-optimizer' ); ?></p></div></div>
+            <div class="kashimop-card-heading"><div><h2><?php echo esc_html__( 'Help & Documentation', 'kashida-image-optimizer' ); ?></h2><p><?php echo esc_html__( 'Everything you need to use Kashida Image Optimizer.', 'kashida-image-optimizer' ); ?></p></div></div>
         <div class="kashimop-help">
-            <h3><?php echo esc_html__( 'ما وظيفة إضافة كشيدة لتحسين الصور؟', 'kashida-image-optimizer' ); ?></h3>
-            <p><?php echo esc_html__( 'تنشئ إضافة كشيدة نسخ WebP وAVIF محسّنة من صور JPG/JPEG وPNG مع الحفاظ على الصورة الأصلية دون تعديل.', 'kashida-image-optimizer' ); ?></p>
+            <h3><?php echo esc_html__( 'What does Kashida Image Optimizer do?', 'kashida-image-optimizer' ); ?></h3>
+            <p><?php echo esc_html__( 'Kashida Image Optimizer creates optimized WebP and AVIF versions of JPG/JPEG and PNG images while keeping the original image unchanged.', 'kashida-image-optimizer' ); ?></p>
 
             <h3><?php echo esc_html__( 'How to use', 'kashida-image-optimizer' ); ?></h3>
             <ol>
                 <li><strong><?php echo esc_html__( 'Automatic optimization:', 'kashida-image-optimizer' ); ?></strong> <?php echo esc_html__( 'Enable Auto-convert new uploads to optimize new images automatically after WordPress finishes processing the upload.', 'kashida-image-optimizer' ); ?></li>
-                <li><strong><?php echo esc_html__( 'Existing images:', 'kashida-image-optimizer' ); ?></strong> <?php echo esc_html__( 'استخدم زر «بدء التحويل الجماعي» لتحسين الصور الموجودة مسبقًا في مكتبة الوسائط.', 'kashida-image-optimizer' ); ?></li>
+                <li><strong><?php echo esc_html__( 'Existing images:', 'kashida-image-optimizer' ); ?></strong> <?php echo esc_html__( 'Use Start Batch Conversion to optimize images already in the Media Library.', 'kashida-image-optimizer' ); ?></li>
                 <li><strong><?php echo esc_html__( 'New settings for existing files:', 'kashida-image-optimizer' ); ?></strong> <?php echo esc_html__( 'Use Regenerate Optimized Images to delete existing WebP/AVIF files and recreate them with the current settings.', 'kashida-image-optimizer' ); ?></li>
-                <li><strong><?php echo esc_html__( 'Individual images:', 'kashida-image-optimizer' ); ?></strong> <?php echo esc_html__( 'استخدم عمود «تحسين كشيدة» في مكتبة الوسائط لتحسين صورة محددة أو إعادة تحسينها أو حذف نسخها المحسّنة.', 'kashida-image-optimizer' ); ?></li>
+                <li><strong><?php echo esc_html__( 'Individual images:', 'kashida-image-optimizer' ); ?></strong> <?php echo esc_html__( 'Use the Kashida Optimization column in the Media Library to optimize an individual image, re-optimize it, or delete its optimized copies.', 'kashida-image-optimizer' ); ?></li>
             </ol>
 
             <h3><?php echo esc_html__( 'Batch conversion interruptions', 'kashida-image-optimizer' ); ?></h3>
@@ -595,8 +595,8 @@ function kashimop_render_page() {
         </div>
 
         <div class="kashimop-admin-footer">
-            <img src="<?php echo esc_url( plugin_dir_url( __FILE__ ) . 'assets/kashida-logo.svg' ); ?>" alt="كشيدة للخدمات الإعلامية" />
-            <div><?php echo esc_html__( 'تطوير', 'kashida-image-optimizer' ); ?> <a href="https://kashida.ly/" target="_blank" rel="noopener noreferrer">كشيدة للخدمات الإعلامية</a> — <?php echo esc_html__( 'بواسطة', 'kashida-image-optimizer' ); ?> <a href="https://www.behance.net/Mrwan_elgobee" target="_blank" rel="noopener noreferrer">Mrwan elGobee</a></div>
+            <img src="<?php echo esc_url( plugin_dir_url( __FILE__ ) . 'assets/kashida-logo.svg' ); ?>" alt="Kashida Media Services" />
+            <div><?php echo esc_html__( 'Developed', 'kashida-image-optimizer' ); ?> <a href="https://kashida.ly/" target="_blank" rel="noopener noreferrer">Kashida Media Services</a> — <?php echo esc_html__( 'by', 'kashida-image-optimizer' ); ?> <a href="https://www.behance.net/Mrwan_elgobee" target="_blank" rel="noopener noreferrer">Mrwan elGobee</a></div>
         </div>
     </div>
     <?php
@@ -614,11 +614,11 @@ add_filter( 'manage_media_columns', function ( $columns ) {
     foreach ( $columns as $key => $label ) {
         $new[ $key ] = $label;
         if ( 'date' === $key ) {
-            $new['kashimop_optimization'] = 'تحسين كشيدة';
+            $new['kashimop_optimization'] = __( 'Kashida Optimization', 'kashida-image-optimizer' );
         }
     }
     if ( ! isset( $new['kashimop_optimization'] ) ) {
-        $new['kashimop_optimization'] = 'تحسين كشيدة';
+        $new['kashimop_optimization'] = __( 'Kashida Optimization', 'kashida-image-optimizer' );
     }
     return $new;
 } );
