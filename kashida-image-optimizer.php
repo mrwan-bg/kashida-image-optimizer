@@ -996,7 +996,7 @@ add_action( 'admin_enqueue_scripts', function ( $hook ) {
     ';
     wp_add_inline_style( 'common', $css );
 
-
+    $kashimop_js_i18n = kashimop_get_preview_i18n();
     $kashimop_js_i18n_json = wp_json_encode( $kashimop_js_i18n );
     $inline = "
     jQuery(function($){
