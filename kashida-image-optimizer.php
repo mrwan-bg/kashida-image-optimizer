@@ -373,7 +373,7 @@ function kashimop_render_page() {
                     <p><?php echo esc_html__( 'Lightweight image optimization with WebP & AVIF.', 'kashida-image-optimizer' ); ?></p>
                 </div>
             </div>
-            <span class="kashimop-version">v5.1.34</span>
+            <span class="kashimop-version">v5.1.36</span>
         </div>
 
         <nav class="kashimop-tabs" aria-label="Kashida Image Optimizer">
@@ -951,6 +951,32 @@ add_action( 'wp_ajax_kashimop_media_delete', function () {
     }
 } );
 
+/**
+ * Shared translations for the optimization preview dialog.
+ *
+ * @return array<string, string>
+ */
+function kashimop_get_preview_i18n() {
+    return array(
+        'Optimization Result' => __( 'Optimization Result', 'kashida-image-optimizer' ),
+        'Saved' => __( 'Saved', 'kashida-image-optimizer' ),
+        'Best' => __( 'Best', 'kashida-image-optimizer' ),
+        'Original' => __( 'Original', 'kashida-image-optimizer' ),
+        'Close' => __( 'Close', 'kashida-image-optimizer' ),
+        'Keep optimized' => __( 'Keep optimized', 'kashida-image-optimizer' ),
+        'Delete optimized' => __( 'Delete optimized', 'kashida-image-optimizer' ),
+        'Deleting...' => __( 'Deleting...', 'kashida-image-optimizer' ),
+        'Delete failed.' => __( 'Delete failed.', 'kashida-image-optimizer' ),
+        'Request failed. Please try again.' => __( 'Request failed. Please try again.', 'kashida-image-optimizer' ),
+        'Processing...' => __( 'Processing...', 'kashida-image-optimizer' ),
+        'Operation failed.' => __( 'Operation failed.', 'kashida-image-optimizer' ),
+        'Delete the optimized WebP/AVIF files for this image? The original will not be deleted.' => __( 'Delete the optimized WebP/AVIF files for this image? The original will not be deleted.', 'kashida-image-optimizer' ),
+        'Delete the optimized WebP/AVIF files for this image? The original JPG/PNG will not be deleted.' => __( 'Delete the optimized WebP/AVIF files for this image? The original JPG/PNG will not be deleted.', 'kashida-image-optimizer' ),
+        'Re-optimize this image using the current quality settings? Existing WebP/AVIF files will be replaced.' => __( 'Re-optimize this image using the current quality settings? Existing WebP/AVIF files will be replaced.', 'kashida-image-optimizer' ),
+        'The original image has not been modified. Review the result above before deciding whether to keep or delete the optimized versions.' => __( 'The original image has not been modified. Review the result above before deciding whether to keep or delete the optimized versions.', 'kashida-image-optimizer' )
+    );
+}
+
 /* ============================================================
  * SETTINGS PAGE UI
  * ============================================================ */
@@ -970,24 +996,7 @@ add_action( 'admin_enqueue_scripts', function ( $hook ) {
     ';
     wp_add_inline_style( 'common', $css );
 
-    $kashimop_js_i18n = array(
-        'Optimization Result' => __( 'Optimization Result', 'kashida-image-optimizer' ),
-        'Saved' => __( 'Saved', 'kashida-image-optimizer' ),
-        'Best' => __( 'Best', 'kashida-image-optimizer' ),
-        'Original' => __( 'Original', 'kashida-image-optimizer' ),
-        'Close' => __( 'Close', 'kashida-image-optimizer' ),
-        'Keep optimized' => __( 'Keep optimized', 'kashida-image-optimizer' ),
-        'Delete optimized' => __( 'Delete optimized', 'kashida-image-optimizer' ),
-        'Deleting...' => __( 'Deleting...', 'kashida-image-optimizer' ),
-        'Delete failed.' => __( 'Delete failed.', 'kashida-image-optimizer' ),
-        'Request failed. Please try again.' => __( 'Request failed. Please try again.', 'kashida-image-optimizer' ),
-        'Processing...' => __( 'Processing...', 'kashida-image-optimizer' ),
-        'Operation failed.' => __( 'Operation failed.', 'kashida-image-optimizer' ),
-        'Delete the optimized WebP/AVIF files for this image? The original will not be deleted.' => __( 'Delete the optimized WebP/AVIF files for this image? The original will not be deleted.', 'kashida-image-optimizer' ),
-        'Delete the optimized WebP/AVIF files for this image? The original JPG/PNG will not be deleted.' => __( 'Delete the optimized WebP/AVIF files for this image? The original JPG/PNG will not be deleted.', 'kashida-image-optimizer' ),
-        'Re-optimize this image using the current quality settings? Existing WebP/AVIF files will be replaced.' => __( 'Re-optimize this image using the current quality settings? Existing WebP/AVIF files will be replaced.', 'kashida-image-optimizer' ),
-        'The original image has not been modified. Review the result above before deciding whether to keep or delete the optimized versions.' => __( 'The original image has not been modified. Review the result above before deciding whether to keep or delete the optimized versions.', 'kashida-image-optimizer' )
-    );
+
     $kashimop_js_i18n_json = wp_json_encode( $kashimop_js_i18n );
     $inline = "
     jQuery(function($){
@@ -1059,24 +1068,7 @@ add_action( 'admin_enqueue_scripts', function ( $hook ) {
     ';
     wp_add_inline_style( 'list-tables', $css );
 
-    $kashimop_media_js_i18n = array(
-        'Optimization Result' => __( 'Optimization Result', 'kashida-image-optimizer' ),
-        'Saved' => __( 'Saved', 'kashida-image-optimizer' ),
-        'Best' => __( 'Best', 'kashida-image-optimizer' ),
-        'Original' => __( 'Original', 'kashida-image-optimizer' ),
-        'Close' => __( 'Close', 'kashida-image-optimizer' ),
-        'Keep optimized' => __( 'Keep optimized', 'kashida-image-optimizer' ),
-        'Delete optimized' => __( 'Delete optimized', 'kashida-image-optimizer' ),
-        'Deleting...' => __( 'Deleting...', 'kashida-image-optimizer' ),
-        'Delete failed.' => __( 'Delete failed.', 'kashida-image-optimizer' ),
-        'Request failed. Please try again.' => __( 'Request failed. Please try again.', 'kashida-image-optimizer' ),
-        'Processing...' => __( 'Processing...', 'kashida-image-optimizer' ),
-        'Operation failed.' => __( 'Operation failed.', 'kashida-image-optimizer' ),
-        'Delete the optimized WebP/AVIF files for this image? The original will not be deleted.' => __( 'Delete the optimized WebP/AVIF files for this image? The original will not be deleted.', 'kashida-image-optimizer' ),
-        'Delete the optimized WebP/AVIF files for this image? The original JPG/PNG will not be deleted.' => __( 'Delete the optimized WebP/AVIF files for this image? The original JPG/PNG will not be deleted.', 'kashida-image-optimizer' ),
-        'Re-optimize this image using the current quality settings? Existing WebP/AVIF files will be replaced.' => __( 'Re-optimize this image using the current quality settings? Existing WebP/AVIF files will be replaced.', 'kashida-image-optimizer' ),
-        'The original image has not been modified. Review the result above before deciding whether to keep or delete the optimized versions.' => __( 'The original image has not been modified. Review the result above before deciding whether to keep or delete the optimized versions.', 'kashida-image-optimizer' ),
-    );
+    $kashimop_media_js_i18n = kashimop_get_preview_i18n();
     $kashimop_media_js_i18n_json = wp_json_encode( $kashimop_media_js_i18n );
     $nonce_js = wp_json_encode( $nonce );
     $inline = "    jQuery(function($){
@@ -1465,96 +1457,21 @@ function kashimop_clear_batch_cache() {
     delete_transient( KASHIMOP_BATCH_CACHE_KEY );
 }
 
-/* ============================================================
- * AJAX: BATCH CONVERT
- * ============================================================ */
-
-add_action( 'wp_ajax_kashimop_batch_convert', function () {
+/**
+ * Processes one chunk for the requested batch operation and returns progress.
+ *
+ * @param callable $processor Attachment processing callback.
+ * @param string   $operation_label Label used in error logging.
+ * @param bool     $track_deleted Whether to include deleted derivative count.
+ */
+function kashimop_process_batch_request( $processor, $operation_label, $track_deleted = false ) {
     check_ajax_referer( 'kashimop_ajax_nonce', 'nonce' );
-    if ( ! current_user_can( 'manage_options' ) ) wp_send_json_error( array( 'message' => __( 'Permission denied', 'kashida-image-optimizer' ) ) );
+    if ( ! current_user_can( 'manage_options' ) ) {
+        wp_send_json_error( array( 'message' => __( 'Permission denied', 'kashida-image-optimizer' ) ) );
+    }
 
     $offset = isset( $_POST['offset'] ) ? absint( wp_unslash( $_POST['offset'] ) ) : 0;
-
-    // Refresh the cached ID list only at the start of a run; reuse it for subsequent offsets.
-    $ids   = kashimop_get_cached_image_ids( 0 === $offset );
-    $total = count( $ids );
-    $chunk = array_slice( $ids, $offset, KASHIMOP_BATCH_SIZE );
-    $errors = array();
-
-    foreach ( $chunk as $id ) {
-        try {
-            kashimop_convert_attachment_all_sizes( $id );
-        } catch ( Throwable $e ) {
-            $errors[] = sprintf( 'Attachment #%d failed: %s', $id, $e->getMessage() );
-            kashimop_log_error( "Batch conversion failed for attachment {$id}: " . $e->getMessage() );
-        }
-    }
-
-    $processed = min( $offset + count( $chunk ), $total );
-    $done = $processed >= $total;
-
-    if ( $done ) {
-        kashimop_clear_batch_cache();
-    }
-
-    wp_send_json_success( array(
-        'processed' => $processed,
-        'total'     => $total,
-        'done'      => $done,
-        'errors'    => $errors,
-    ) );
-} );
-
-/* ============================================================
- * AJAX: REGENERATE OPTIMIZED IMAGES
- * ============================================================ */
-
-add_action( 'wp_ajax_kashimop_regenerate_batch', function () {
-    check_ajax_referer( 'kashimop_ajax_nonce', 'nonce' );
-    if ( ! current_user_can( 'manage_options' ) ) wp_send_json_error( array( 'message' => __( 'Permission denied', 'kashida-image-optimizer' ) ) );
-
-    $offset = isset( $_POST['offset'] ) ? absint( wp_unslash( $_POST['offset'] ) ) : 0;
-
-    $ids   = kashimop_get_cached_image_ids( 0 === $offset );
-    $total = count( $ids );
-    $chunk = array_slice( $ids, $offset, KASHIMOP_BATCH_SIZE );
-    $errors = array();
-
-    foreach ( $chunk as $id ) {
-        try {
-            kashimop_regenerate_attachment_all_sizes( $id );
-        } catch ( Throwable $e ) {
-            $errors[] = sprintf( 'Attachment #%d failed: %s', $id, $e->getMessage() );
-            kashimop_log_error( "Regeneration failed for attachment {$id}: " . $e->getMessage() );
-        }
-    }
-
-    $processed = min( $offset + count( $chunk ), $total );
-    $done = $processed >= $total;
-
-    if ( $done ) {
-        kashimop_clear_batch_cache();
-    }
-
-    wp_send_json_success( array(
-        'processed' => $processed,
-        'total'     => $total,
-        'done'      => $done,
-        'errors'    => $errors,
-    ) );
-} );
-
-/* ============================================================
- * AJAX: RESTORE ORIGINALS
- * ============================================================ */
-
-add_action( 'wp_ajax_kashimop_restore_originals_batch', function () {
-    check_ajax_referer( 'kashimop_ajax_nonce', 'nonce' );
-    if ( ! current_user_can( 'manage_options' ) ) wp_send_json_error( array( 'message' => __( 'Permission denied', 'kashida-image-optimizer' ) ) );
-
-    $offset = isset( $_POST['offset'] ) ? absint( wp_unslash( $_POST['offset'] ) ) : 0;
-
-    $ids   = kashimop_get_cached_image_ids( 0 === $offset );
+    $ids = kashimop_get_cached_image_ids( 0 === $offset );
     $total = count( $ids );
     $chunk = array_slice( $ids, $offset, KASHIMOP_BATCH_SIZE );
     $errors = array();
@@ -1562,10 +1479,13 @@ add_action( 'wp_ajax_kashimop_restore_originals_batch', function () {
 
     foreach ( $chunk as $id ) {
         try {
-            $deleted += kashimop_delete_attachment_derivatives( $id );
+            $result = call_user_func( $processor, $id );
+            if ( $track_deleted ) {
+                $deleted += (int) $result;
+            }
         } catch ( Throwable $e ) {
             $errors[] = sprintf( 'Attachment #%d failed: %s', $id, $e->getMessage() );
-            kashimop_log_error( "Restore originals failed for attachment {$id}: " . $e->getMessage() );
+            kashimop_log_error( sprintf( '%s for attachment %d: %s', $operation_label, $id, $e->getMessage() ) );
         }
     }
 
@@ -1576,13 +1496,34 @@ add_action( 'wp_ajax_kashimop_restore_originals_batch', function () {
         kashimop_clear_batch_cache();
     }
 
-    wp_send_json_success( array(
+    $response = array(
         'processed' => $processed,
         'total'     => $total,
         'done'      => $done,
-        'deleted'   => $deleted,
-        'errors'    => $errors,
-    ) );
+    );
+
+    if ( $track_deleted ) {
+        $response['deleted'] = $deleted;
+    }
+
+    $response['errors'] = $errors;
+    wp_send_json_success( $response );
+}
+
+/* ============================================================
+ * AJAX: BATCH OPERATIONS
+ * ============================================================ */
+
+add_action( 'wp_ajax_kashimop_batch_convert', function () {
+    kashimop_process_batch_request( 'kashimop_convert_attachment_all_sizes', 'Batch conversion failed' );
+} );
+
+add_action( 'wp_ajax_kashimop_regenerate_batch', function () {
+    kashimop_process_batch_request( 'kashimop_regenerate_attachment_all_sizes', 'Regeneration failed' );
+} );
+
+add_action( 'wp_ajax_kashimop_restore_originals_batch', function () {
+    kashimop_process_batch_request( 'kashimop_delete_attachment_derivatives', 'Restore originals failed', true );
 } );
 
 /* ============================================================
