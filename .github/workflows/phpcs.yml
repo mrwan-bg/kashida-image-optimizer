@@ -32,4 +32,4 @@ jobs:
             --standard=WordPress \
             --extensions=php \
             --report=summary \
-            kashida-image-optimizer/
+            .
