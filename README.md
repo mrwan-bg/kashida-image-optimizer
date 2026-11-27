@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/mrwan-bg/kashida-image-optimizer/releases">
-    <img src="https://img.shields.io/badge/Version-5.1.35-F15B40" alt="Latest Release">
+    <img src="https://img.shields.io/badge/Version-5.1.36-F15B40" alt="Latest Release">
   </a>
   <img src="https://img.shields.io/badge/WordPress-5.5%2B-21759B?logo=wordpress&logoColor=white" alt="WordPress 5.5+">
   <img src="https://img.shields.io/badge/PHP-8.0%2B-777BB4?logo=php&logoColor=white" alt="PHP 8.0+">
@@ -97,11 +97,11 @@ Explore the plugin interface and features below.
 
 ## Installation
 
-1. Download [Kashida Image Optimizer v5.1.35](https://github.com/mrwan-bg/kashida-image-optimizer/releases).
+1. Download [Kashida Image Optimizer v5.1.36](https://github.com/mrwan-bg/kashida-image-optimizer/releases/tag/v5.1.36).
 2. Log in to your WordPress dashboard.
 3. Navigate to **Plugins → Add New Plugin**.
 4. Click **Upload Plugin**.
-5. Select `kashida-image-optimizer.zip`.
+5. Select `kashida-image-optimizer-5.1.36.zip`.
 6. Click **Install Now**.
 7. Click **Activate Plugin** after installation.
 8. Open **Kashida Image Optimizer → Settings**.
@@ -138,6 +138,18 @@ Output format availability depends on the capabilities of the installed image-pr
 
 For current WordPress environment recommendations, see the [official WordPress requirements](https://wordpress.org/about/requirements/).
 
+## Compatibility Verification
+
+Version **5.1.36** was tested in **WordPress Playground** with the following environment:
+
+- **WordPress:** 7.2-RC2
+- **PHP:** 8.6.0-dev
+- **WordPress Plugin Check:** Completed with no errors
+
+WordPress 7.2-RC2 is a release candidate; this verification records the tested RC environment and does not claim testing against a later final release.
+
+The plugin's minimum requirements remain **WordPress 5.5** and **PHP 8.0**.
+
 ---
 
 ## Plugin Information
@@ -145,10 +157,12 @@ For current WordPress environment recommendations, see the [official WordPress r
 | Property | Details |
 |---|---|
 | Plugin Name | Kashida Image Optimizer |
-| Current Version | 5.1.35 |
+| Current Version | 5.1.36 |
 | Requires WordPress | 5.5 or later |
-| Tested up to | WordPress 7.1 |
+| Tested up to | WordPress 7.2-RC2 |
 | Requires PHP | 8.0 or later |
+| PHP Compatibility Test | PHP 8.6.0-dev |
+| Plugin Check | Passed with no errors |
 | License | GPL-2.0-or-later |
 | Text Domain | `kashida-image-optimizer` |
 | Supported Input Formats | JPG, JPEG, PNG |
@@ -198,7 +212,7 @@ Before submitting an issue, include your WordPress version, PHP version, image-p
 
 Download available ZIP packages from [GitHub Releases](https://github.com/mrwan-bg/kashida-image-optimizer/releases).
 
-**Current documented version:** `5.1.35`
+**Current documented version:** `5.1.36`
 
 ---
 
