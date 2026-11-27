@@ -33,8 +33,10 @@ jobs:
         run: |
           set -euo pipefail
           mapfile -d '' files < <(
-            find kashida-image-optimizer \
-              -type f -name '*.php' -print0
+            find . -type f -name '*.php' \
+              -not -path './.git/*' \
+              -not -path './vendor/*' \
+              -print0
           )
 
           if [ "${#files[@]}" -eq 0 ]; then
