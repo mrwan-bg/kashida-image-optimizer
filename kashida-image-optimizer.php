@@ -389,7 +389,7 @@ function kashimop_render_page() {
                     <th><label for="kashimop_webp_quality"><?php echo esc_html__( 'WebP Quality', 'kashida-image-optimizer' ); ?></label></th>
                     <td>
                         <div class="kashimop-quality-control">
-                            <input type="range" min="1" max="100" step="1" id="kashimop_webp_quality_range" value="<?php echo esc_attr( $settings['webp_quality'] ); ?>" />
+                            <input type="range" min="1" max="100" step="1" id="kashimop_webp_quality_range" aria-label="<?php echo esc_attr__( 'WebP quality adjustment', 'kashida-image-optimizer' ); ?>" value="<?php echo esc_attr( $settings['webp_quality'] ); ?>" />
                             <input type="number" min="1" max="100" step="1" id="kashimop_webp_quality"
                                 name="<?php echo esc_attr( KASHIMOP_OPTION ); ?>[webp_quality]"
                                 value="<?php echo esc_attr( $settings['webp_quality'] ); ?>" />
@@ -432,7 +432,7 @@ function kashimop_render_page() {
                     <th><label for="kashimop_avif_quality"><?php echo esc_html__( 'AVIF Quality', 'kashida-image-optimizer' ); ?></label></th>
                     <td>
                         <div class="kashimop-quality-control">
-                            <input type="range" min="1" max="100" step="1" id="kashimop_avif_quality_range" value="<?php echo esc_attr( $settings['avif_quality'] ); ?>" />
+                            <input type="range" min="1" max="100" step="1" id="kashimop_avif_quality_range" aria-label="<?php echo esc_attr__( 'AVIF quality adjustment', 'kashida-image-optimizer' ); ?>" value="<?php echo esc_attr( $settings['avif_quality'] ); ?>" />
                             <input type="number" min="1" max="100" step="1" id="kashimop_avif_quality"
                                 name="<?php echo esc_attr( KASHIMOP_OPTION ); ?>[avif_quality]"
                                 value="<?php echo esc_attr( $settings['avif_quality'] ); ?>" />
@@ -463,7 +463,7 @@ function kashimop_render_page() {
                     </td>
                 </tr>
                 <tr>
-                    <th><label><?php echo esc_html__( 'Smart Quality', 'kashida-image-optimizer' ); ?></label></th>
+                    <th scope="row"><?php echo esc_html__( 'Smart Quality', 'kashida-image-optimizer' ); ?></th>
                     <td>
                         <div style="display:grid;grid-template-columns:180px 90px 180px 90px;gap:8px 12px;align-items:center;max-width:500px">
                             <label for="kashimop_smart_photo_webp_quality"><?php echo esc_html__( 'Photo WebP', 'kashida-image-optimizer' ); ?></label>
@@ -489,7 +489,7 @@ function kashimop_render_page() {
                     </td>
                 </tr>
                 <tr>
-                    <th><label><?php echo esc_html__( 'Quality Presets', 'kashida-image-optimizer' ); ?></label></th>
+                    <th scope="row"><?php echo esc_html__( 'Quality Presets', 'kashida-image-optimizer' ); ?></th>
                     <td>
                         <div class="kashimop-quality-presets">
                             <button type="button" class="button" data-webp="80" data-avif="60" data-photo-webp="80" data-graphics-webp="90" data-photo-avif="60" data-graphics-avif="70"><?php echo esc_html__( 'Smaller Files', 'kashida-image-optimizer' ); ?></button>
