@@ -1,0 +1,571 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Kashida Image Optimizer 5.1.35\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"X-Generator: Poedit 3.9\n"
+
+msgid "%1$s image attachment(s) found in the library. Processing %2$s attachment per request for reliability."
+msgstr "عدد مرفقات الصور في المكتبة: %1$s. تتم معالجة %2$s مرفق في كل طلب لزيادة الموثوقية."
+
+msgid "%d optimized file(s) deleted. Original image remains untouched."
+msgstr "تم حذف %d من الملفات المحسّنة. بقيت الصورة الأصلية دون تغيير."
+
+msgid "10 MB or 6000 × 6000 px"
+msgstr "10 ميغابايت أو 6000 × 6000 بكسل"
+
+msgid "A previous batch was interrupted. Click the same batch action to resume from image"
+msgstr "انقطعت دفعة سابقة. اضغط زر العملية نفسه للاستكمال من الصورة"
+
+msgid "AVIF"
+msgstr "AVIF"
+
+msgid "AVIF Quality"
+msgstr "جودة AVIF"
+
+msgid "AVIF files"
+msgstr "ملفات AVIF"
+
+msgid "AVIF usually reaches similar visual quality at a lower setting. Recommended: 60-75. Default: 70."
+msgstr "يحقق AVIF عادةً جودة بصرية مشابهة بإعداد أقل. الموصى به: 60–75. الافتراضي: 70."
+
+msgid "AVIF —"
+msgstr "AVIF —"
+
+msgid "AVIF ✓ "
+msgstr "AVIF ✓ "
+
+msgid "Also generate AVIF versions"
+msgstr "إنشاء نسخ AVIF أيضًا"
+
+msgid "Auto-convert new uploads"
+msgstr "تحويل الصور الجديدة تلقائيًا"
+
+msgid "Automatic optimization was skipped. The original will not be modified."
+msgstr "تم تخطي التحسين التلقائي. لن يتم تعديل الصورة الأصلية."
+
+msgid "Automatic optimization:"
+msgstr "التحسين التلقائي:"
+
+msgid "Automatically convert images on upload"
+msgstr "تحويل الصور تلقائيًا عند رفعها"
+
+msgid "Automatically distinguish photographic images from graphics"
+msgstr "التمييز تلقائيًا بين الصور الفوتوغرافية والرسومات"
+
+msgid "Batch Convert Existing Library"
+msgstr "تحويل الصور الموجودة في المكتبة دفعة واحدة"
+
+msgid "Batch conversion interruptions"
+msgstr "انقطاع التحويل الجماعي"
+
+msgid "Best"
+msgstr "الأفضل"
+
+msgid "Best:"
+msgstr "الأفضل:"
+
+msgid "Calculate Stats"
+msgstr "حساب الإحصاءات"
+
+msgid "Calculate Stats shows optimization results, while Scan for Orphans helps find optimized files whose original image no longer exists."
+msgstr "يعرض «حساب الإحصاءات» نتائج التحسين، بينما يبحث «فحص الملفات اليتيمة» عن نسخ WebP وAVIF التي لم تعد صورتها الأصلية موجودة."
+
+msgid "Calculating..."
+msgstr "جارٍ حساب الإحصاءات..."
+
+msgid "Cleanup Orphan Files"
+msgstr "تنظيف الملفات اليتيمة"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Connection interrupted. Retrying"
+msgstr "انقطع الاتصال. إعادة المحاولة"
+
+msgid "Continue"
+msgstr "متابعة"
+
+msgid "Converted images"
+msgstr "الصور المحوّلة"
+
+msgid "Delete All Orphans"
+msgstr "حذف جميع الملفات اليتيمة"
+
+msgid "Delete Optimized & Restore Originals"
+msgstr "حذف النسخ المحسّنة واستعادة الأصلية"
+
+msgid "Delete Optimized &amp; Restore Originals"
+msgstr "حذف النسخ المحسّنة واستعادة الأصلية"
+
+msgid "Delete all orphan WebP/AVIF files?"
+msgstr "هل تريد حذف جميع ملفات WebP/AVIF اليتيمة؟"
+
+msgid "Delete failed."
+msgstr "فشل الحذف."
+
+msgid "Delete generated WebP/AVIF files when this plugin is deleted"
+msgstr "حذف ملفات WebP/AVIF التي أنشأتها الإضافة عند حذفها"
+
+msgid "Delete optimized"
+msgstr "حذف النسخ المحسّنة"
+
+msgid "Delete the optimized WebP/AVIF files for this image? The original JPG/PNG will not be deleted."
+msgstr "هل تريد حذف ملفات WebP/AVIF المحسّنة لهذه الصورة؟ لن تُحذف صورة JPG/PNG الأصلية."
+
+msgid "Delete the optimized WebP/AVIF files for this image? The original will not be deleted."
+msgstr "هل تريد حذف ملفات WebP/AVIF المحسّنة لهذه الصورة؟ لن تُحذف الصورة الأصلية."
+
+msgid "Deleting..."
+msgstr "جارٍ الحذف..."
+
+msgid "Developed by"
+msgstr "تطوير"
+
+msgid "Done!"
+msgstr "اكتمل!"
+
+msgid "Enable AVIF"
+msgstr "تفعيل AVIF"
+
+msgid "Enable Auto-convert new uploads to optimize new images automatically after WordPress finishes processing the upload."
+msgstr "فعّل تحويل الصور الجديدة لتحسينها تلقائيًا بعد أن ينتهي WordPress من معالجة الرفع."
+
+msgid "Error:"
+msgstr "خطأ:"
+
+msgid "Everything you need to use Kashida Image Optimizer."
+msgstr "كل ما تحتاج إليه لاستخدام إضافة كشيدة لتحسين الصور."
+
+msgid "Existing images:"
+msgstr "الصور الموجودة:"
+
+msgid "Find optimized files whose original image no longer exists."
+msgstr "العثور على الملفات المحسّنة التي لم تعد صورها الأصلية موجودة."
+
+msgid "Finds .webp/.avif files whose original JPG/PNG no longer exists."
+msgstr "يعثر على ملفات WebP/AVIF التي لم يعد ملف JPG/PNG الأصلي الخاص بها موجودًا."
+
+msgid "For the first optimization of a large library, allow the batch to run and use Continue if the server interrupts it. Do not restart from the beginning unless you intentionally want to."
+msgstr "عند تحسين مكتبة كبيرة لأول مرة، اترك العملية تعمل واستخدم «متابعة» إذا أوقفها الخادم. لا تبدأ من البداية إلا إذا كنت تقصد ذلك."
+
+msgid "For very large libraries, run the batch in several sessions. If HTTP 403 continues, ask your hosting provider to check its firewall/WAF logs. Do not disable security protection globally."
+msgstr "إذا كانت مكتبة الصور كبيرة جدًا، نفّذ التحويل على عدة جلسات. إذا استمر خطأ HTTP 403، اطلب من شركة الاستضافة مراجعة سجلات جدار الحماية/WAF. لا تعطّل الحماية بالكامل."
+
+msgid "Graphics AVIF"
+msgstr "جودة AVIF للرسومات"
+
+msgid "Graphics WebP"
+msgstr "جودة WebP للرسومات"
+
+msgid "Help"
+msgstr "المساعدة"
+
+msgid "Help & Documentation"
+msgstr "المساعدة والتوثيق"
+
+msgid "Help &amp; Documentation"
+msgstr "المساعدة والتوثيق"
+
+msgid "High Quality"
+msgstr "جودة عالية"
+
+msgid "Higher quality preserves more detail but creates larger files. Recommended: 80-90. Default: 85."
+msgstr "الجودة الأعلى تحافظ على تفاصيل أكثر لكنها تنتج ملفات أكبر. الموصى به: 80–90. الافتراضي: 85."
+
+msgid "Higher quality preserves more detail but creates larger files. Recommended: <strong>80-90</strong>. Default: 85."
+msgstr "الجودة الأعلى تحفظ تفاصيل أكثر لكنها تنتج ملفات أكبر. الموصى به: 80–90. الافتراضي: 85."
+
+msgid "How to use"
+msgstr "طريقة الاستخدام"
+
+msgid "Image Tools"
+msgstr "أدوات الصور"
+
+msgid "Image optimized successfully."
+msgstr "تم تحسين الصورة بنجاح."
+
+msgid "Image re-optimized successfully."
+msgstr "تمت إعادة تحسين الصورة بنجاح."
+
+msgid "Images exceeding either limit are not optimized automatically. The original remains untouched, and <strong>Optimize now</strong> is still available for manual processing."
+msgstr "لا يتم تحسين الصور التي تتجاوز أيًا من الحدين تلقائيًا. يبقى الأصل دون تغيير، ويظل خيار «تحسين الآن» متاحًا للمعالجة اليدوية."
+
+msgid "Images exceeding either limit are not optimized automatically. The original remains untouched, and Optimize now is still available for manual processing."
+msgstr "لا يتم تحسين الصور التي تتجاوز أيًا من الحدين تلقائيًا. لن يتغير الملف الأصلي، ويبقى خيار «تحسين الآن» متاحًا للمعالجة اليدوية."
+
+msgid "Images larger than 10 MB or wider/taller than 6000 px are not optimized automatically to avoid excessive server resource usage. They can still be optimized manually from Media Library."
+msgstr "لا يتم تحسين الصور التي يزيد حجمها على 10 ميغابايت أو يتجاوز عرضها أو ارتفاعها 6000 بكسل تلقائيًا لتجنب استهلاك موارد الخادم. ويمكن تحسينها يدويًا من مكتبة الوسائط."
+
+msgid "Images larger than <strong>10 MB</strong> or wider/taller than <strong>6000 px</strong> are not optimized automatically to avoid excessive server resource usage. They can still be optimized manually from Media Library."
+msgstr "لا يتم تحسين الصور الأكبر من 10 ميغابايت أو التي يتجاوز عرضها أو ارتفاعها 6000 بكسل تلقائيًا لتجنب استهلاك موارد الخادم. يمكن تحسينها يدويًا من مكتبة الوسائط."
+
+msgid "Individual images:"
+msgstr "الصور الفردية:"
+
+msgid "Invalid image."
+msgstr "صورة غير صالحة."
+
+msgid "Kashida Image Optimizer"
+msgstr "كشيدة لتحسين الصور"
+
+msgid "Kashida Image Optimizer creates optimized <strong>WebP</strong> and <strong>AVIF</strong> versions of your JPG/JPEG and PNG images while keeping the original image unchanged."
+msgstr "تنشئ إضافة كاشيدة نسخ WebP وAVIF محسّنة من صور JPG/JPEG وPNG مع إبقاء الصورة الأصلية دون تغيير."
+
+msgid "Kashida Image Optimizer creates optimized WebP and AVIF versions of your JPG/JPEG and PNG images while keeping the original image unchanged."
+msgstr "تنشئ إضافة كشيدة نسخ WebP وAVIF محسّنة من صور JPG/JPEG وPNG مع الحفاظ على الصورة الأصلية دون تعديل."
+
+msgid "Keep a separate site backup before bulk cleanup or uninstall cleanup. Original JPG/PNG files are preserved by this plugin, but normal backup practices are still recommended."
+msgstr "احتفظ بنسخة احتياطية للموقع قبل التنظيف الجماعي أو تنظيف إلغاء التثبيت. تحافظ الإضافة على ملفات JPG/PNG الأصلية، لكن يظل النسخ الاحتياطي المعتاد موصى به."
+
+msgid "Keep optimized"
+msgstr "الاحتفاظ بالنسخ المحسّنة"
+
+msgid "Large Image Protection"
+msgstr "الحماية من الصور الكبيرة"
+
+msgid "Large image — Not optimized"
+msgstr "صورة كبيرة — لم يتم تحسينها"
+
+msgid "Large images"
+msgstr "الصور الكبيرة"
+
+msgid "Large-image protection: automatic optimization is skipped for images over 10 MB or wider/taller than 6000 px. You can always optimize them manually from Media Library."
+msgstr "الحماية من الصور الكبيرة: يتم تخطي التحسين التلقائي للصور التي يتجاوز حجمها 10 ميغابايت أو يتجاوز عرضها أو ارتفاعها 6000 بكسل. يمكنك تحسينها يدويًا من مكتبة الوسائط."
+
+msgid "Lightweight image optimization with WebP & AVIF."
+msgstr "تحسين خفيف للصور باستخدام WebP وAVIF."
+
+msgid "Lightweight image optimization with WebP &amp; AVIF."
+msgstr "تحسين خفيف للصور باستخدام WebP وAVIF."
+
+msgid "Lossless — lossless WebP for all PNGs"
+msgstr "دون فقدان — استخدام WebP دون فقدان لكل صور PNG"
+
+msgid "Lossless — preserve PNG pixels in WebP"
+msgstr "دون فقدان — الحفاظ على بكسلات PNG عند التحويل إلى WebP"
+
+msgid "New settings for existing files:"
+msgstr "تطبيق الإعدادات الجديدة على الملفات الموجودة:"
+
+msgid "No orphan files found."
+msgstr "لم يتم العثور على ملفات يتيمة."
+
+msgid "Not optimized"
+msgstr "غير محسّنة"
+
+msgid "Note about batch processing"
+msgstr "ملاحظة حول المعالجة الجماعية"
+
+msgid "Operation failed."
+msgstr "فشلت العملية."
+
+msgid "Optimization Result"
+msgstr "نتيجة التحسين"
+
+msgid "Optimization Statistics"
+msgstr "إحصاءات التحسين"
+
+msgid "Optimize now"
+msgstr "تحسين الآن"
+
+msgid "Optimized"
+msgstr "تم التحسين"
+
+msgid "Optimized size"
+msgstr "الحجم بعد التحسين"
+
+msgid "Optional and disabled by default. When enabled, deleting this plugin removes only its matching WebP/AVIF derivatives for JPG/JPEG/PNG attachments. Original images are preserved. This action cannot be undone."
+msgstr "اختياري ومعطّل افتراضيًا. عند تفعيله، يحذف إلغاء تثبيت الإضافة نسخ WebP/AVIF المرتبطة بمرفقات JPG/JPEG/PNG فقط. تبقى الصور الأصلية محفوظة. لا يمكن التراجع عن هذا الإجراء."
+
+msgid "Original"
+msgstr "الأصلية"
+
+msgid "Original file missing"
+msgstr "الملف الأصلي غير موجود"
+
+msgid "Original files"
+msgstr "الملفات الأصلية"
+
+msgid "Original size"
+msgstr "الحجم الأصلي"
+
+msgid "Original:"
+msgstr "الأصل:"
+
+msgid "Original: "
+msgstr "الأصل: "
+
+msgid "PNG → WebP Handling"
+msgstr "طريقة معالجة PNG إلى WebP"
+
+msgid "Permission denied"
+msgstr "غير مسموح"
+
+msgid "Photo AVIF"
+msgstr "جودة AVIF للصور"
+
+msgid "Photo WebP"
+msgstr "جودة WebP للصور"
+
+msgid "Presets only change the two quality values above. They do not modify existing optimized files until you use <strong>Re-optimize</strong> or <strong>Regenerate Optimized Images</strong>."
+msgstr "تغيّر الإعدادات المسبقة قيم الجودة فقط. لن تتغير الملفات المحسّنة الموجودة حتى تستخدم «إعادة التحسين» أو «إعادة إنشاء الصور المحسّنة»."
+
+msgid "Presets only change the two quality values above. They do not modify existing optimized files until you use Re-optimize or Regenerate Optimized Images."
+msgstr "تغيّر الإعدادات المسبقة قيم الجودة فقط. لا تتغير الملفات المحسّنة الموجودة حتى تستخدم «إعادة التحسين» أو «إعادة إنشاء الصور المحسّنة»."
+
+msgid "Process existing images or restore the original files."
+msgstr "معالجة الصور الموجودة أو استعادة استخدام الملفات الأصلية."
+
+msgid "Processed"
+msgstr "تمت المعالجة"
+
+msgid "Processing..."
+msgstr "جارٍ المعالجة..."
+
+msgid "Quality Presets"
+msgstr "إعدادات الجودة المسبقة"
+
+msgid "Quality settings"
+msgstr "إعدادات الجودة"
+
+msgid "Quality — use WebP quality for all PNGs"
+msgstr "الجودة — استخدام إعداد جودة WebP لكل صور PNG"
+
+msgid "Quality — use WebP quality setting for all PNGs"
+msgstr "الجودة — استخدام إعداد جودة WebP لكل صور PNG"
+
+msgid "Re-optimize"
+msgstr "إعادة التحسين"
+
+msgid "Re-optimize this image using the current quality settings? Existing WebP/AVIF files will be replaced."
+msgstr "هل تريد إعادة تحسين هذه الصورة باستخدام إعدادات الجودة الحالية؟ سيتم استبدال ملفات WebP/AVIF الموجودة."
+
+msgid "Recommended"
+msgstr "موصى به"
+
+msgid "Recommended workflow"
+msgstr "سير العمل الموصى به"
+
+msgid "Recommended: <strong>Smart</strong>. Transparent PNGs such as logos, UI graphics and product artwork are encoded losslessly; opaque PNGs use the smart Photo/Graphics quality when Smart Content Detection is enabled."
+msgstr "الموصى به: ذكي. تُحفظ شفافية ملفات PNG مثل الشعارات والرسومات دون فقدان؛ وتستخدم الصور غير الشفافة جودة الصور أو الرسومات الذكية عند تفعيل الكشف الذكي."
+
+msgid "Recommended: Photo WebP 85, Graphics WebP 95, Photo AVIF 70, Graphics AVIF 80."
+msgstr "الإعدادات الموصى بها: WebP للصور 85، WebP للرسومات 95، AVIF للصور 70، وAVIF للرسومات 80."
+
+msgid "Recommended: Smart. Transparent PNGs such as logos, UI graphics and product artwork are encoded losslessly; opaque PNGs use the smart Photo/Graphics quality when Smart Content Detection is enabled."
+msgstr "الموصى به: ذكي. تُحوّل صور PNG الشفافة مثل الشعارات والرسومات ورسوم المنتجات دون فقدان؛ أما الصور غير الشفافة فتستخدم جودة الصور أو الرسومات الذكية عند تفعيل الكشف الذكي عن المحتوى."
+
+msgid "Regenerate Optimized Images"
+msgstr "إعادة إنشاء الصور المحسّنة"
+
+msgid "Regeneration deletes existing .webp/.avif files and recreates them using current quality settings. Restore deletes only .webp/.avif files; original JPG/PNG files are never touched."
+msgstr "تحذف إعادة الإنشاء ملفات WebP/AVIF الحالية وتعيد إنشائها وفق إعدادات الجودة الحالية. أما الاستعادة فتحذف ملفات WebP/AVIF فقط ولا تمس ملفات JPG/PNG الأصلية."
+
+msgid "Request failed. Please retry."
+msgstr "فشل الطلب. يرجى المحاولة مجددًا."
+
+msgid "Request failed. Please try again."
+msgstr "فشل الطلب. يرجى المحاولة مجددًا."
+
+msgid "Review the space saved by optimized images."
+msgstr "راجع المساحة التي وفرتها الصور المحسّنة."
+
+msgid "Save Settings"
+msgstr "حفظ الإعدادات"
+
+msgid "Save your settings before starting a batch. Test the process with a small number of images first."
+msgstr "احفظ الإعدادات قبل بدء التحويل الجماعي. اختبر العملية أولًا على عدد قليل من الصور."
+
+msgid "Saved"
+msgstr "تم التوفير"
+
+msgid "Scan for Orphans"
+msgstr "فحص الملفات اليتيمة"
+
+msgid "Scanning..."
+msgstr "جارٍ الفحص..."
+
+msgid "Server compatibility"
+msgstr "توافق الخادم"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Smaller Files"
+msgstr "ملفات أصغر"
+
+msgid "Smart Content Detection"
+msgstr "الكشف الذكي عن المحتوى"
+
+msgid "Smart Quality"
+msgstr "الجودة الذكية"
+
+msgid "Smart — lossless for transparent PNGs"
+msgstr "ذكي — ضغط دون فقدان للصور الشفافة"
+
+msgid "Some hosting servers, firewalls, security plugins, or request limits may interrupt a batch when many images are processed, especially during the first run. This is not necessarily a problem with the images. If processing stops, wait briefly and click Continue to resume from the saved checkpoint. Keep the same browser and website open, and avoid clearing browser storage until the batch is complete."
+msgstr "قد توقف بعض الخوادم أو جدران الحماية أو إضافات الأمان أو حدود الطلبات عملية التحويل عند معالجة عدد كبير من الصور، خصوصًا في المرة الأولى. لا يعني ذلك بالضرورة وجود مشكلة في الصور. إذا توقفت العملية، انتظر قليلًا ثم اضغط «متابعة» للاستكمال من نقطة الحفظ. استخدم المتصفح والموقع نفسيهما ولا تمسح بيانات المتصفح حتى تكتمل العملية."
+
+msgid "Space saved"
+msgstr "المساحة الموفرة"
+
+msgid "Start Batch Conversion"
+msgstr "بدء التحويل الجماعي"
+
+msgid "Statistics & cleanup"
+msgstr "الإحصاءات والتنظيف"
+
+msgid "Statistics &amp; cleanup"
+msgstr "الإحصاءات والتنظيف"
+
+msgid "The original JPG/JPEG/PNG file is preserved. Deleting an optimized file restores delivery to the original image."
+msgstr "يُحفظ ملف JPG/JPEG/PNG الأصلي. وحذف الملف المحسّن يعيد تقديم الصورة الأصلية."
+
+msgid "The original image has not been modified. Review the result above before deciding whether to keep or delete the optimized versions."
+msgstr "لم يتم تعديل الصورة الأصلية. راجع النتيجة أعلاه قبل تحديد الاحتفاظ بالنسخ المحسّنة أو حذفها."
+
+msgid "The request failed. Progress is saved; you can retry to continue from the last unfinished batch."
+msgstr "فشل الطلب. تم حفظ التقدم؛ يمكنك المحاولة مجددًا للاستكمال من آخر دفعة غير مكتملة."
+
+msgid "The server blocked this request (HTTP 403). Progress is saved for this page. Check your hosting firewall/security logs, then try again."
+msgstr "حظر الخادم هذا الطلب (HTTP 403). تم حفظ التقدم لهذه الصفحة. افحص سجلات جدار الحماية والأمان لدى الاستضافة ثم حاول مجددًا."
+
+msgid "The uninstall cleanup option is off by default. If enabled, deleting the plugin removes generated WebP/AVIF derivatives for supported image attachments. Original JPG/JPEG/PNG files are not deleted. This cleanup cannot be undone."
+msgstr "خيار التنظيف عند إلغاء التثبيت معطّل افتراضيًا. عند تفعيله، يؤدي حذف الإضافة إلى إزالة نسخ WebP/AVIF المشتقة للمرفقات المدعومة. لا تُحذف ملفات JPG/JPEG/PNG الأصلية. لا يمكن التراجع عن هذا التنظيف."
+
+msgid "This will delete all generated WebP/AVIF files and make WordPress use the original JPG/PNG files again. Original files will NOT be deleted. Continue?"
+msgstr "سيحذف هذا جميع ملفات WebP/AVIF المنشأة ويعيد WordPress لاستخدام ملفات JPG/PNG الأصلية. لن تُحذف الملفات الأصلية. هل تريد المتابعة؟"
+
+msgid "This will delete and recreate all WebP/AVIF files using current quality settings. Continue?"
+msgstr "سيحذف هذا ملفات WebP/AVIF ويعيد إنشاءها وفق إعدادات الجودة الحالية. هل تريد المتابعة؟"
+
+msgid "Total images"
+msgstr "إجمالي الصور"
+
+msgid "Uninstall Cleanup"
+msgstr "التنظيف عند إلغاء التثبيت"
+
+msgid "Uninstall cleanup"
+msgstr "التنظيف عند إلغاء التثبيت"
+
+msgid "Use Regenerate Optimized Images only when you want to recreate existing WebP/AVIF files with the current quality settings."
+msgstr "استخدم «إعادة إنشاء الصور المحسّنة» فقط عندما تريد إعادة إنشاء ملفات WebP/AVIF بالإعدادات الحالية."
+
+msgid "Use Regenerate Optimized Images to delete existing WebP/AVIF files and recreate them with the current settings."
+msgstr "استخدم «إعادة إنشاء الصور المحسّنة» لحذف ملفات WebP/AVIF الموجودة وإنشائها مجددًا بالإعدادات الحالية."
+
+msgid "Use Start Batch Conversion to optimize images already in your Media Library."
+msgstr "استخدم زر «بدء التحويل الجماعي» لتحسين الصور الموجودة مسبقًا في مكتبة الوسائط."
+
+msgid "Use the Kashida Optimization column in Media Library to Optimize, Re-optimize, or Delete optimized files for a specific image."
+msgstr "استخدم عمود «تحسين كشيدة» في مكتبة الوسائط لتحسين صورة محددة أو إعادة تحسينها أو حذف نسخها المحسّنة."
+
+msgid "Uses lightweight image analysis to detect transparent/graphic artwork and low-color illustrations. Photos use the normal quality settings; detected graphics use higher quality to protect text, edges and flat colors. The original file is never modified."
+msgstr "يستخدم تحليلًا خفيفًا للصورة لاكتشاف الرسومات الشفافة والرسومات ذات الألوان المحدودة. تستخدم الصور الفوتوغرافية إعدادات الجودة المعتادة، بينما تحصل الرسومات المكتشفة على جودة أعلى للحفاظ على النصوص والحواف والألوان المسطحة. لا يتم تعديل الملف الأصلي."
+
+msgid "WebP"
+msgstr "WebP"
+
+msgid "WebP Quality"
+msgstr "جودة WebP"
+
+msgid "WebP and AVIF encoding depends on the image libraries available on your server. AVIF options may be unavailable if the server does not support AVIF encoding. Large images may use more memory and processing time."
+msgstr "يعتمد ترميز WebP وAVIF على مكتبات الصور المتاحة على الخادم. قد لا تتوفر خيارات AVIF إذا لم يدعم الخادم ترميزه. وقد تحتاج الصور الكبيرة إلى ذاكرة ووقت معالجة أكبر."
+
+msgid "WebP and AVIF have separate quality settings. <strong>Smart PNG</strong> can automatically preserve transparent PNG artwork using lossless WebP, while <strong>Smart Content Detection</strong> can use different quality levels for photos and graphics."
+msgstr "لـ WebP وAVIF إعدادات جودة منفصلة. يمكن لميزة PNG الذكية الحفاظ على الصور الشفافة دون فقدان، كما يمكن للكشف الذكي استخدام مستويات جودة مختلفة للصور والرسومات."
+
+msgid "WebP and AVIF have separate quality settings. Smart PNG can automatically preserve transparent PNG artwork using lossless WebP, while Smart Content Detection can use different quality levels for photos and graphics."
+msgstr "لـ WebP وAVIF إعدادات جودة منفصلة. يمكن لميزة PNG الذكية الحفاظ على شفافية صور PNG باستخدام WebP دون فقدان، كما يمكن للكشف الذكي استخدام مستويات جودة مختلفة للصور الفوتوغرافية والرسومات."
+
+msgid "WebP files"
+msgstr "ملفات WebP"
+
+msgid "WebP —"
+msgstr "WebP —"
+
+msgid "WebP ✓ "
+msgstr "WebP ✓ "
+
+msgid "What does Kashida Image Optimizer do?"
+msgstr "ما وظيفة إضافة كشيدة لتحسين الصور؟"
+
+msgid "Your login or security token may have expired. Reload this page and try again."
+msgstr "قد تكون جلسة الدخول أو رمز الأمان قد انتهت صلاحيته. أعد تحميل الصفحة ثم حاول مجددًا."
+
+msgid "attachment per request for reliability."
+msgstr "مرفق واحد في كل طلب لزيادة الموثوقية."
+
+msgid "by"
+msgstr "بواسطة"
+
+msgid "file(s) deleted."
+msgstr "تم حذف الملف/الملفات."
+
+msgid "helps find optimized files whose original image no longer exists."
+msgstr "يساعد في العثور على الملفات المحسّنة التي لم تعد صورها الأصلية موجودة."
+
+msgid "image attachment(s) found in the library. Processing"
+msgstr "مرفق/مرفقات صور موجودة في المكتبة. تتم معالجة"
+
+msgid "images processed"
+msgstr "صورة تمت معالجتها"
+
+msgid "processing next image..."
+msgstr "جارٍ معالجة الصورة التالية..."
+
+msgid "shows optimization results, while"
+msgstr "يعرض نتائج التحسين، بينما"
+
+msgid "unknown"
+msgstr "غير معروف"
+
+msgid "Resuming from image"
+msgstr "جارٍ الاستكمال من الصورة"
+
+msgid "كشيدة لتحسين الصور"
+msgstr "كشيدة لتحسين الصور"
+
+msgid "كل ما تحتاج إليه لاستخدام إضافة كشيدة لتحسين الصور."
+msgstr "كل ما تحتاج إليه لاستخدام إضافة كشيدة لتحسين الصور."
+
+msgid "ما وظيفة إضافة كشيدة لتحسين الصور؟"
+msgstr "ما وظيفة إضافة كشيدة لتحسين الصور؟"
+
+msgid "تنشئ إضافة كشيدة نسخ WebP وAVIF محسّنة من صور JPG/JPEG وPNG مع الحفاظ على الصورة الأصلية دون تعديل."
+msgstr "تنشئ إضافة كشيدة نسخ WebP وAVIF محسّنة من صور JPG/JPEG وPNG مع الحفاظ على الصورة الأصلية دون تعديل."
+
+msgid "استخدم زر «بدء التحويل الجماعي» لتحسين الصور الموجودة مسبقًا في مكتبة الوسائط."
+msgstr "استخدم زر «بدء التحويل الجماعي» لتحسين الصور الموجودة مسبقًا في مكتبة الوسائط."
+
+msgid "استخدم عمود «تحسين كشيدة» في مكتبة الوسائط لتحسين صورة محددة أو إعادة تحسينها أو حذف نسخها المحسّنة."
+msgstr "استخدم عمود «تحسين كشيدة» في مكتبة الوسائط لتحسين صورة محددة أو إعادة تحسينها أو حذف نسخها المحسّنة."
+
+msgid "يعرض «حساب الإحصاءات» نتائج التحسين، بينما يبحث «فحص الملفات اليتيمة» عن نسخ WebP وAVIF التي لم تعد صورتها الأصلية موجودة."
+msgstr "يعرض «حساب الإحصاءات» نتائج التحسين، بينما يبحث «فحص الملفات اليتيمة» عن نسخ WebP وAVIF التي لم تعد صورتها الأصلية موجودة."
+
+msgid "إذا توقفت العملية الجماعية، يُحفظ التقدم في هذا المتصفح. اضغط «متابعة» للاستكمال من آخر صورة غير مكتملة. استخدم المتصفح والموقع نفسيهما ولا تمسح بيانات المتصفح قبل انتهاء العملية."
+msgstr "إذا توقفت العملية الجماعية، يُحفظ التقدم في هذا المتصفح. اضغط «متابعة» للاستكمال من آخر صورة غير مكتملة. استخدم المتصفح والموقع نفسيهما ولا تمسح بيانات المتصفح قبل انتهاء العملية."
+
+msgid "تطوير"
+msgstr "تطوير"
+
+msgid "بواسطة"
+msgstr "بواسطة"
+
+msgid "حذف النسخ المحسّنة واستعادة الصور الأصلية"
+msgstr "حذف النسخ المحسّنة واستعادة الصور الأصلية"
+
+msgid "If a batch is interrupted by a connection error or a server response such as HTTP 403, the progress checkpoint is saved in this browser. The batch button changes to Continue when a saved checkpoint is available. Click it to resume from the last unfinished image; successfully processed images are skipped according to the saved position. Use the same browser and website. Clearing browser storage or switching browsers may remove access to this checkpoint."
+msgstr "إذا انقطعت العملية الجماعية بسبب مشكلة في الاتصال أو استجابة من الخادم مثل HTTP 403، فسيُحفظ موضع التقدم في هذا المتصفح. يتغير زر العملية إلى «متابعة» عند توفر نقطة استكمال محفوظة. اضغط عليه للمتابعة من آخر صورة غير مكتملة؛ وتُتجاوز الصور التي عولجت وفق موضع الحفظ. استخدم المتصفح والموقع نفسيهما. قد يؤدي مسح بيانات المتصفح أو تغييره إلى فقدان نقطة الاستكمال."
+
+msgid "A security plugin, hosting firewall, CDN/WAF, ModSecurity rule, rate limit, or a stale login/security token can block requests to WordPress admin-ajax.php. If HTTP 403 continues, check the security plugin and hosting firewall logs. Do not disable security protection globally; ask the host or plugin vendor to identify the specific rule and allow only the legitimate request if appropriate. Kashida Image Optimizer cannot override a block imposed before WordPress processes the request."
+msgstr "قد تمنع إضافة أمان أو جدار حماية الاستضافة أو CDN/WAF أو قاعدة ModSecurity أو حدود الطلبات أو انتهاء صلاحية رمز الدخول/الأمان الطلبات المرسلة إلى WordPress admin-ajax.php. إذا استمر خطأ HTTP 403، فتحقق من سجلات إضافة الأمان وجدار حماية الاستضافة. لا تعطّل الحماية بالكامل؛ اطلب من شركة الاستضافة أو مطوّر الإضافة تحديد القاعدة المسؤولة والسماح بالطلب المشروع فقط عند الحاجة. لا تستطيع إضافة كشيدة لتحسين الصور تجاوز الحظر الذي يحدث قبل أن يعالج WordPress الطلب."

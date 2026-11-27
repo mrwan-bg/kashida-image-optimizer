@@ -1,0 +1,380 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Kashida Image Optimizer 5.1.35\n"
+"Report-Msgid-Bugs-To: https://kashida.ly/\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: kashida-image-optimizer\n"
+
+msgid "%1$s image attachment(s) found in the library. Processing %2$s attachment per request for reliability."
+
+msgid "%d optimized file(s) deleted. Original image remains untouched."
+
+msgid "10 MB or 6000 × 6000 px"
+
+msgid "A previous batch was interrupted. Click the same batch action to resume from image"
+
+msgid "AVIF"
+
+msgid "AVIF Quality"
+
+msgid "AVIF files"
+
+msgid "AVIF usually reaches similar visual quality at a lower setting. Recommended: 60-75. Default: 70."
+
+msgid "AVIF —"
+
+msgid "AVIF ✓ "
+
+msgid "Also generate AVIF versions"
+
+msgid "Auto-convert new uploads"
+
+msgid "Automatic optimization was skipped. The original will not be modified."
+
+msgid "Automatic optimization:"
+
+msgid "Automatically convert images on upload"
+
+msgid "Automatically distinguish photographic images from graphics"
+
+msgid "Batch Convert Existing Library"
+
+msgid "Batch conversion interruptions"
+
+msgid "Best"
+
+msgid "Best:"
+
+msgid "Calculate Stats"
+
+msgid "Calculate Stats shows optimization results, while Scan for Orphans helps find optimized files whose original image no longer exists."
+
+msgid "Calculating..."
+
+msgid "Cleanup Orphan Files"
+
+msgid "Close"
+
+msgid "Connection interrupted. Retrying"
+
+msgid "Continue"
+
+msgid "Converted images"
+
+msgid "Delete All Orphans"
+
+msgid "Delete Optimized & Restore Originals"
+
+msgid "Delete Optimized &amp; Restore Originals"
+
+msgid "Delete all orphan WebP/AVIF files?"
+
+msgid "Delete failed."
+
+msgid "Delete generated WebP/AVIF files when this plugin is deleted"
+
+msgid "Delete optimized"
+
+msgid "Delete the optimized WebP/AVIF files for this image? The original JPG/PNG will not be deleted."
+
+msgid "Delete the optimized WebP/AVIF files for this image? The original will not be deleted."
+
+msgid "Deleting..."
+
+msgid "Developed by"
+
+msgid "Done!"
+
+msgid "Enable AVIF"
+
+msgid "Enable Auto-convert new uploads to optimize new images automatically after WordPress finishes processing the upload."
+
+msgid "Error:"
+
+msgid "Everything you need to use Kashida Image Optimizer."
+
+msgid "Existing images:"
+
+msgid "Find optimized files whose original image no longer exists."
+
+msgid "Finds .webp/.avif files whose original JPG/PNG no longer exists."
+
+msgid "For the first optimization of a large library, allow the batch to run and use Continue if the server interrupts it. Do not restart from the beginning unless you intentionally want to."
+
+msgid "For very large libraries, run the batch in several sessions. If HTTP 403 continues, ask your hosting provider to check its firewall/WAF logs. Do not disable security protection globally."
+
+msgid "Graphics AVIF"
+
+msgid "Graphics WebP"
+
+msgid "Help"
+
+msgid "Help & Documentation"
+
+msgid "Help &amp; Documentation"
+
+msgid "High Quality"
+
+msgid "Higher quality preserves more detail but creates larger files. Recommended: 80-90. Default: 85."
+
+msgid "Higher quality preserves more detail but creates larger files. Recommended: <strong>80-90</strong>. Default: 85."
+
+msgid "How to use"
+
+msgid "Image Tools"
+
+msgid "Image optimized successfully."
+
+msgid "Image re-optimized successfully."
+
+msgid "Images exceeding either limit are not optimized automatically. The original remains untouched, and <strong>Optimize now</strong> is still available for manual processing."
+
+msgid "Images exceeding either limit are not optimized automatically. The original remains untouched, and Optimize now is still available for manual processing."
+
+msgid "Images larger than 10 MB or wider/taller than 6000 px are not optimized automatically to avoid excessive server resource usage. They can still be optimized manually from Media Library."
+
+msgid "Images larger than <strong>10 MB</strong> or wider/taller than <strong>6000 px</strong> are not optimized automatically to avoid excessive server resource usage. They can still be optimized manually from Media Library."
+
+msgid "Individual images:"
+
+msgid "Invalid image."
+
+msgid "Kashida Image Optimizer"
+
+msgid "Kashida Image Optimizer creates optimized <strong>WebP</strong> and <strong>AVIF</strong> versions of your JPG/JPEG and PNG images while keeping the original image unchanged."
+
+msgid "Kashida Image Optimizer creates optimized WebP and AVIF versions of your JPG/JPEG and PNG images while keeping the original image unchanged."
+
+msgid "Keep a separate site backup before bulk cleanup or uninstall cleanup. Original JPG/PNG files are preserved by this plugin, but normal backup practices are still recommended."
+
+msgid "Keep optimized"
+
+msgid "Large Image Protection"
+
+msgid "Large image — Not optimized"
+
+msgid "Large images"
+
+msgid "Large-image protection: automatic optimization is skipped for images over 10 MB or wider/taller than 6000 px. You can always optimize them manually from Media Library."
+
+msgid "Lightweight image optimization with WebP & AVIF."
+
+msgid "Lightweight image optimization with WebP &amp; AVIF."
+
+msgid "Lossless — lossless WebP for all PNGs"
+
+msgid "Lossless — preserve PNG pixels in WebP"
+
+msgid "New settings for existing files:"
+
+msgid "No orphan files found."
+
+msgid "Not optimized"
+
+msgid "Note about batch processing"
+
+msgid "Operation failed."
+
+msgid "Optimization Result"
+
+msgid "Optimization Statistics"
+
+msgid "Optimize now"
+
+msgid "Optimized"
+
+msgid "Optimized size"
+
+msgid "Optional and disabled by default. When enabled, deleting this plugin removes only its matching WebP/AVIF derivatives for JPG/JPEG/PNG attachments. Original images are preserved. This action cannot be undone."
+
+msgid "Original"
+
+msgid "Original file missing"
+
+msgid "Original files"
+
+msgid "Original size"
+
+msgid "Original:"
+
+msgid "Original: "
+
+msgid "PNG → WebP Handling"
+
+msgid "Permission denied"
+
+msgid "Photo AVIF"
+
+msgid "Photo WebP"
+
+msgid "Presets only change the two quality values above. They do not modify existing optimized files until you use <strong>Re-optimize</strong> or <strong>Regenerate Optimized Images</strong>."
+
+msgid "Presets only change the two quality values above. They do not modify existing optimized files until you use Re-optimize or Regenerate Optimized Images."
+
+msgid "Process existing images or restore the original files."
+
+msgid "Processed"
+
+msgid "Processing..."
+
+msgid "Quality Presets"
+
+msgid "Quality settings"
+
+msgid "Quality — use WebP quality for all PNGs"
+
+msgid "Quality — use WebP quality setting for all PNGs"
+
+msgid "Re-optimize"
+
+msgid "Re-optimize this image using the current quality settings? Existing WebP/AVIF files will be replaced."
+
+msgid "Recommended"
+
+msgid "Recommended workflow"
+
+msgid "Recommended: <strong>Smart</strong>. Transparent PNGs such as logos, UI graphics and product artwork are encoded losslessly; opaque PNGs use the smart Photo/Graphics quality when Smart Content Detection is enabled."
+
+msgid "Recommended: Photo WebP 85, Graphics WebP 95, Photo AVIF 70, Graphics AVIF 80."
+
+msgid "Recommended: Smart. Transparent PNGs such as logos, UI graphics and product artwork are encoded losslessly; opaque PNGs use the smart Photo/Graphics quality when Smart Content Detection is enabled."
+
+msgid "Regenerate Optimized Images"
+
+msgid "Regeneration deletes existing .webp/.avif files and recreates them using current quality settings. Restore deletes only .webp/.avif files; original JPG/PNG files are never touched."
+
+msgid "Request failed. Please retry."
+
+msgid "Request failed. Please try again."
+
+msgid "Review the space saved by optimized images."
+
+msgid "Save Settings"
+
+msgid "Save your settings before starting a batch. Test the process with a small number of images first."
+
+msgid "Saved"
+
+msgid "Scan for Orphans"
+
+msgid "Scanning..."
+
+msgid "Server compatibility"
+
+msgid "Settings"
+
+msgid "Smaller Files"
+
+msgid "Smart Content Detection"
+
+msgid "Smart Quality"
+
+msgid "Smart — lossless for transparent PNGs"
+
+msgid "Some hosting servers, firewalls, security plugins, or request limits may interrupt a batch when many images are processed, especially during the first run. This is not necessarily a problem with the images. If processing stops, wait briefly and click Continue to resume from the saved checkpoint. Keep the same browser and website open, and avoid clearing browser storage until the batch is complete."
+
+msgid "Space saved"
+
+msgid "Start Batch Conversion"
+
+msgid "Statistics & cleanup"
+
+msgid "Statistics &amp; cleanup"
+
+msgid "The original JPG/JPEG/PNG file is preserved. Deleting an optimized file restores delivery to the original image."
+
+msgid "The original image has not been modified. Review the result above before deciding whether to keep or delete the optimized versions."
+
+msgid "The request failed. Progress is saved; you can retry to continue from the last unfinished batch."
+
+msgid "The server blocked this request (HTTP 403). Progress is saved for this page. Check your hosting firewall/security logs, then try again."
+
+msgid "The uninstall cleanup option is off by default. If enabled, deleting the plugin removes generated WebP/AVIF derivatives for supported image attachments. Original JPG/JPEG/PNG files are not deleted. This cleanup cannot be undone."
+
+msgid "This will delete all generated WebP/AVIF files and make WordPress use the original JPG/PNG files again. Original files will NOT be deleted. Continue?"
+
+msgid "This will delete and recreate all WebP/AVIF files using current quality settings. Continue?"
+
+msgid "Total images"
+
+msgid "Uninstall Cleanup"
+
+msgid "Uninstall cleanup"
+
+msgid "Use Regenerate Optimized Images only when you want to recreate existing WebP/AVIF files with the current quality settings."
+
+msgid "Use Regenerate Optimized Images to delete existing WebP/AVIF files and recreate them with the current settings."
+
+msgid "Use Start Batch Conversion to optimize images already in your Media Library."
+
+msgid "Use the Kashida Optimization column in Media Library to Optimize, Re-optimize, or Delete optimized files for a specific image."
+
+msgid "Uses lightweight image analysis to detect transparent/graphic artwork and low-color illustrations. Photos use the normal quality settings; detected graphics use higher quality to protect text, edges and flat colors. The original file is never modified."
+
+msgid "WebP"
+
+msgid "WebP Quality"
+
+msgid "WebP and AVIF encoding depends on the image libraries available on your server. AVIF options may be unavailable if the server does not support AVIF encoding. Large images may use more memory and processing time."
+
+msgid "WebP and AVIF have separate quality settings. <strong>Smart PNG</strong> can automatically preserve transparent PNG artwork using lossless WebP, while <strong>Smart Content Detection</strong> can use different quality levels for photos and graphics."
+
+msgid "WebP and AVIF have separate quality settings. Smart PNG can automatically preserve transparent PNG artwork using lossless WebP, while Smart Content Detection can use different quality levels for photos and graphics."
+
+msgid "WebP files"
+
+msgid "WebP —"
+
+msgid "WebP ✓ "
+
+msgid "What does Kashida Image Optimizer do?"
+
+msgid "Your login or security token may have expired. Reload this page and try again."
+
+msgid "attachment per request for reliability."
+
+msgid "by"
+
+msgid "file(s) deleted."
+
+msgid "helps find optimized files whose original image no longer exists."
+
+msgid "image attachment(s) found in the library. Processing"
+
+msgid "images processed"
+
+msgid "processing next image..."
+
+msgid "shows optimization results, while"
+
+msgid "unknown"
+
+msgid "Resuming from image"
+
+msgid "كشيدة لتحسين الصور"
+
+msgid "كل ما تحتاج إليه لاستخدام إضافة كشيدة لتحسين الصور."
+
+msgid "ما وظيفة إضافة كشيدة لتحسين الصور؟"
+
+msgid "تنشئ إضافة كشيدة نسخ WebP وAVIF محسّنة من صور JPG/JPEG وPNG مع الحفاظ على الصورة الأصلية دون تعديل."
+
+msgid "استخدم زر «بدء التحويل الجماعي» لتحسين الصور الموجودة مسبقًا في مكتبة الوسائط."
+
+msgid "استخدم عمود «تحسين كشيدة» في مكتبة الوسائط لتحسين صورة محددة أو إعادة تحسينها أو حذف نسخها المحسّنة."
+
+msgid "يعرض «حساب الإحصاءات» نتائج التحسين، بينما يبحث «فحص الملفات اليتيمة» عن نسخ WebP وAVIF التي لم تعد صورتها الأصلية موجودة."
+
+msgid "إذا توقفت العملية الجماعية، يُحفظ التقدم في هذا المتصفح. اضغط «متابعة» للاستكمال من آخر صورة غير مكتملة. استخدم المتصفح والموقع نفسيهما ولا تمسح بيانات المتصفح قبل انتهاء العملية."
+
+msgid "تطوير"
+
+msgid "بواسطة"
+
+msgid "حذف النسخ المحسّنة واستعادة الصور الأصلية"
+
+msgid "If a batch is interrupted by a connection error or a server response such as HTTP 403, the progress checkpoint is saved in this browser. The batch button changes to Continue when a saved checkpoint is available. Click it to resume from the last unfinished image; successfully processed images are skipped according to the saved position. Use the same browser and website. Clearing browser storage or switching browsers may remove access to this checkpoint."
+
+msgid "A security plugin, hosting firewall, CDN/WAF, ModSecurity rule, rate limit, or a stale login/security token can block requests to WordPress admin-ajax.php. If HTTP 403 continues, check the security plugin and hosting firewall logs. Do not disable security protection globally; ask the host or plugin vendor to identify the specific rule and allow only the legitimate request if appropriate. Kashida Image Optimizer cannot override a block imposed before WordPress processes the request."
