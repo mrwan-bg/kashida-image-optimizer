@@ -2,6 +2,14 @@
 
 All notable changes to Kashida Image Optimizer are documented in this file.
 
+## [5.1.36] - 2026-11-27
+
+### Compatibility verification
+- Verified the plugin in WordPress Playground with WordPress 7.2-RC2 and PHP 8.6.0-dev.
+- Completed WordPress Plugin Check with no errors.
+- Updated the release documentation to identify the tested WordPress and PHP environment.
+- Kept the minimum requirements unchanged: WordPress 5.5+ and PHP 8.0+.
+
 ## [5.1.35] - 2026-10-12
 
 ### Added
